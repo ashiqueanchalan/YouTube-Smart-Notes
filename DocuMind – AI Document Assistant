@@ -1,0 +1,11 @@
+git init
+
+git add .
+
+git commit -m "Initial release: DocuMind AI Document Assistant"
+
+git branch -M main
+
+git remote add origin https://github.com/ashiqueanchalan/documind-ai-document-assistant.git
+
+git push -u origin main
